@@ -12,9 +12,11 @@ You may not need all of this for every module; this includes:
 # TODO: uncomment this once you've defined something in your config file
 # from my.config import new_module_complex as user_config
 
+from dataclasses import dataclass
+from pathlib import Path
 from typing import Sequence, Iterator, NamedTuple
 
-from my.core import dataclass, Paths, Path, get_files, make_logger
+from my.core import Paths, get_files, make_logger
 from my.core.cachew import mcachew
 
 
